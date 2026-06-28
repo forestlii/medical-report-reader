@@ -1,0 +1,41 @@
+/* 医学报告解读 · 统一报告样式（A4 打印 / PDF）
+   配色含义：标题蓝 = 结构层级；引用框黄 = 提示/免责/重点；表头浅蓝 = 数据对照。
+   字体栈跨平台：Windows(雅黑) / macOS(苹方·冬青) / Linux(Noto/思源)。 */
+
+@page { size: A4; margin: 18mm 16mm; }
+* { box-sizing: border-box; }
+
+body {
+  font-family: "Microsoft YaHei","微软雅黑","PingFang SC","Hiragino Sans GB",
+               "Noto Sans CJK SC","Source Han Sans SC","Segoe UI",sans-serif;
+  font-size: 12pt;
+  line-height: 1.75;
+  color: #1a1a1a;
+}
+
+h1 { font-size: 21pt; border-bottom: 2px solid #333; padding-bottom: 6px; margin-bottom: 10px; }
+h2 { font-size: 15pt; margin-top: 1.3em; border-left: 5px solid #2c6fbb; padding-left: 9px; color: #16365c; }
+h3 { font-size: 13pt; margin-top: 1em; color: #2c6fbb; }
+
+p { margin: 0.5em 0; }
+
+/* 提示 / 免责 / 重点结论：暖黄底 + 橙色左边框，醒目但不刺眼 */
+blockquote {
+  background: #fff7e6;
+  border-left: 4px solid #f0a020;
+  margin: 0.8em 0;
+  padding: 9px 13px;
+  border-radius: 4px;
+}
+blockquote p { margin: 0.25em 0; }
+
+/* 指标对照表：细灰边 + 浅蓝表头 */
+table { border-collapse: collapse; width: 100%; margin: 0.9em 0; font-size: 11pt; }
+th, td { border: 1px solid #b8b8b8; padding: 6px 9px; text-align: left; vertical-align: top; }
+th { background: #eef3fa; }
+
+code { background: #f2f2f2; padding: 1px 4px; border-radius: 3px; font-size: 11pt; }
+ul, ol { padding-left: 1.7em; margin: 0.4em 0; }
+li { margin: 0.2em 0; }
+hr { border: none; border-top: 1px solid #ccc; margin: 1.3em 0; }
+strong { color: #000; }
